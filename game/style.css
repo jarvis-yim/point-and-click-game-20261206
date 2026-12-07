@@ -1,0 +1,18 @@
+/* The Clockwork Conservatory: page frame around the painted canvas stage. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #101820; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  background: radial-gradient(1200px 700px at 50% 30%, #22384a 0%, #101820 62%, #080d13 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { width: min(100vw, calc(100vh * 1.6)); aspect-ratio: 1280 / 800; }
+#game {
+  display: block; width: 100%; height: 100%; cursor: pointer;
+  box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(240,214,150,.25);
+  background: #16222e; touch-action: manipulation; user-select: none;
+}
+#status {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
